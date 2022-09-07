@@ -1,15 +1,10 @@
 ![Logo](https://github.com/TheDuggy/EDI/blob/master/misc/logo.png)
-<h1 align="center">EDI</h1>
-<h4 align="center">Extended-Debug-Info Wiki</h4>
-<br>
-<h3>What is EDI?</h3>
+# EDI
+#### Extended-Debug-Info Wiki
+### What is EDI?
 EDI is a spigot-plugin to provide verious information to the server and the game itself. It is highly customisable and full of options to help you.
 
-<h3>Commands</h3>
-EDI only registers two commands:<br> 
-* <code>/settings</code> : Opens the Option-menu<br>
-* <code>/edi-change-key-display-name</code> : Is suggested from the plugin to change the display-key-name. Should not be run by the player with out requestion from the plugin
-<h3>Config<h3>
-If you delete something from the config by accident or update the plugin, it will automatically add the new config-options to the config
+### How did EDI come about?
+It started in my vaccation, where I was thinkin alot about the scoreboard-api from spigot. I already made a plugin which displayed some information on the player-header and player-footer, and I were thinkin about how to bring that on a scoreboard. The desire in me grow to make this idea accesible to everyone. So I sat down and started coding and after 2 weeks my first public accessible plugin was finished!
 
 
